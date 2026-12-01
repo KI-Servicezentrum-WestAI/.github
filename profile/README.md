@@ -1,5 +1,5 @@
 # KI-Servicezentrum WestAI
-<p align="center">
+<p align="left">
   <img src="assets/WestAI_service_cb.svg" 
        alt="WestAI Logo" width="300">
 </p>
